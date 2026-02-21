@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --buddy-mint: #a8e6cf;
+  --buddy-sage: #88d4ab;
+  --buddy-forest: #1e4620;
+  --buddy-forest-hover: #163318;
+  --buddy-cream: #fefdfb;
+  --buddy-coral: #c75c5c;
+  --buddy-warm: #f5f0ea;
+  --buddy-ink: #0f1419;
+  --buddy-muted: #64748b;
+  --buddy-surface: rgba(255, 255, 255, 0.85);
+  --buddy-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --buddy-shadow-lg: 0 4px 20px rgba(0, 0, 0, 0.07);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(165deg, #fafaf9 0%, #f4f5f0 35%, #eef3ed 100%);
+  min-height: 100vh;
+  color: var(--buddy-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.buddy-input:focus {
+  box-shadow: 0 0 0 3px rgba(30, 70, 32, 0.12);
+}
+
+.buddy-btn-primary {
+  background: var(--buddy-forest);
+  color: white;
+}
+
+.buddy-btn-primary:hover:not(:disabled) {
+  background: var(--buddy-forest-hover);
+}
+
+.buddy-card {
+  background: var(--buddy-surface);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--buddy-shadow);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
